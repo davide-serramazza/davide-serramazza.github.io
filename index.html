@@ -5,409 +5,390 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
 <html>
-	<head>
-		<title>Davide Serramazza - PhD Candidate in XAI</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="Academic CV of Davide Serramazza, PhD Candidate in Explainable AI for Time Series at University College Dublin" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<style>
-			/* Additional custom styles for education/publications */
-			.education-item, .publication-item, .job-item {
-				margin-bottom: 2em;
+<head>
+	<title>Davide Serramazza - AI & ML Engineer</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="Portfolio of Davide Serramazza, PhD in Explainable AI. Specialized in NLP, RAG, and production ML systems." />
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<style>
+		/* Additional custom styles for education/publications */
+		.education-item, .publication-item, .job-item, .project-item {
+			margin-bottom: 2em;
+		}
+		.education-header, .publication-header, .job-header, .project-header {
+			display: flex;
+			justify-content: space-between;
+			align-items: baseline;
+			flex-wrap: wrap;
+			margin-bottom: 0.3em;
+		}
+		.education-date, .publication-date, .job-date, .project-date {
+			font-size: 0.85em;
+			color: #787878;
+		}
+		.education-institution, .publication-venue, .job-title {
+			font-weight: 600;
+			color: #5a5a5a;
+			margin: 0.2em 0;
+			font-size: 0.9em;
+		}
+		.education-details, .publication-authors, .job-details, .project-details {
+			font-size: 0.9em;
+			line-height: 1.4;
+			margin: 0.5em 0 0 0;
+			color: #5a5a5a;
+		}
+		.education-divider, .publication-divider, .project-divider {
+			margin: 1.2em 0;
+			border: 0;
+			border-top: 1px solid #e0e0e0;
+		}
+		.skill-list {
+			list-style: none;
+			padding-left: 0;
+		}
+		.skill-list li {
+			margin-bottom: 0.8em;
+			padding-left: 1.2em;
+			position: relative;
+		}
+		.skill-list li:before {
+			content: "▹";
+			position: absolute;
+			left: 0;
+			color: #49bf9d;
+		}
+		@media screen and (max-width: 736px) {
+			.education-header, .publication-header, .job-header, .project-header {
+				flex-direction: column;
 			}
-			.education-header, .publication-header, .job-header {
-				display: flex;
-				justify-content: space-between;
-				align-items: baseline;
-				flex-wrap: wrap;
-				margin-bottom: 0.3em;
-			}
-			.education-date, .publication-date, .job-date {
-				font-size: 0.85em;
-				color: #787878;
-			}
-			.education-institution, .publication-venue, .job-title {
-				font-weight: 600;
-				color: #5a5a5a;
-				margin: 0.2em 0;
-				font-size: 0.9em;
-			}
-			.education-details, .publication-authors, .job-details {
-				font-size: 0.9em;
-				line-height: 1.4;
-				margin: 0.5em 0 0 0;
-				color: #5a5a5a;
-			}
-			.education-divider, .publication-divider {
-				margin: 1.2em 0;
-				border: 0;
-				border-top: 1px solid #e0e0e0;
-			}
-			.skill-list {
-				list-style: none;
-				padding-left: 0;
-			}
-			.skill-list li {
-				margin-bottom: 0.8em;
-				padding-left: 1.2em;
-				position: relative;
-			}
-			.skill-list li:before {
-				content: "▹";
-				position: absolute;
-				left: 0;
-				color: #49bf9d;
-			}
-			@media screen and (max-width: 736px) {
-				.education-header, .publication-header, .job-header {
-					flex-direction: column;
-				}
-			}
-		</style>
-	</head>
-	<body class="is-preload">
+		}
+	</style>
+</head>
+<body class="is-preload">
 
-		<!-- Header -->
-			<header id="header">
-				<div class="inner">
-					<a href="#" class="image avatar"><img src="images/1664570621696.jpeg" alt="Davide Serramazza profile photo" /></a>
-					<h1><strong>Davide Italo Serramazza</strong><br />
-						PhD in Explainable AI – Now Available for Applied Scientist or ML Engineer Roles </h1>
-				</div>
-			</header>
+<!-- Header -->
+<header id="header">
+	<div class="inner">
+		<a href="#" class="image avatar"><img src="images/1664570621696.jpeg" alt="Davide Serramazza profile photo" /></a>
+		<h1><strong>Davide Italo Serramazza</strong><br />
+			PhD in Explainable AI (XAI)<br />
+			Applied AI & ML Engineer</h1>
+	</div>
+</header>
 
-		<!-- Main -->
-			<div id="main">
+<!-- Main -->
+<div id="main">
 
+	<!-- One - About -->
+	<section id="one">
+		<header class="major">
+			<h2>Bridging Academic Research and Production AI</h2>
+		</header>
+		<p>I hold a PhD in Computer Science from University College Dublin (UCD). My research focused on Explainable Artificial Intelligence (XAI) for Multivariate Time Series Classification, during which I published 5 first-author papers and built the <strong>tsCaptum</strong> library (downloaded over 5,700 times on PyPI) and <strong>drXAI</strong> framework (on GitHub).<br /><br />
+			Beyond academic research, I have strong industrial experience taking models from research to production environments. In py previous job, I built <strong>REST API microservices</strong> and <strong>ML pipelines</strong> to deploy Computer Vision models. I have also developed end-to-end NLP and <strong> RAG pipelines, deploying them to cloud infrastructure (GCP) </strong> .<br /><br />
 
+			I am currently seeking <strong> Applied AI, ML Engineer, or Data Scientist roles </strong>  where I can build and deploy scalable, reliable AI systems.</p>
+		<ul class="actions">
+			<li><a href="Davide_Serramazza_CV.pdf" class="button">Download CV (PDF)</a></li>
+		</ul>
+	</section>
 
+	<!-- NEW: Featured Project RAG -->
+	<section id="featured-rag">
+		<h2>Featured Project: Cloud RAG Pipeline</h2>
+		<div class="project-item">
+			<div class="project-header">
+				<h3>Generative AI & Retrieval System</h3>
+				<span class="project-date">Live on Cloud</span>
+			</div>
+			<p class="project-details">
+				<strong>Problem:</strong> LLMs often hallucinate when answering questions about private data. Building reliable AI assistants requires strong grounding in factual data.<br>
+				<strong>Solution:</strong> Built a local RAG pipeline using a local LLM (Qwen2.5-3B), ChromaDB, and BGE embeddings via Hugging Face. Migrated the architecture to a serverless Google Cloud environment using Cloud Run, Firestore (vector search), Gemini embeddings, and Groq for fast inference.<br>
+				To ensure reliability, I designed a 50-question evaluation harness to benchmark retrieval accuracy (achieving 100% Hit@1/Hit@3), and built CI/CD pipelines using GitHub Actions and MLflow for model validation.
+				<br><strong>Tech stack:</strong> Python, GCP (Cloud Run, Firestore), FastAPI, Hugging Face, ChromaDB, Groq API, MLflow, Docker, CI/CD.
+			</p>
+			<ul class="actions">
+				<li><a href="https://davide-serramazza.github.io/rag" class="button primary small">Live Demo</a></li>
+				<li><a href="https://github.com/davide-serramazza/cloud-rag-harness" class="button small">GitHub Repository</a></li>
+			</ul>
+		</div>
+		<hr class="project-divider">
+	</section>
 
+	<!-- Featured Project Box (tsCaptum) -->
+	<section id="featured-project">
+		<h2>Featured Project: tsCaptum</h2>
+		<div class="project-item">
+			<div class="project-header">
+				<h3>XAI Library for Time Series Classification</h3>
+				<span class="project-date">Live on PyPI</span>
+			</div>
+			<p class="project-details">
+				<strong>Problem:</strong> Standard XAI frameworks (like Captum) are not optimized for time-series data and are computationally slow.<br>
+				<strong>Solution:</strong> Built <strong>tsCaptum</strong>, an open-source Python library that bridges Captum with time-series frameworks (aeon, sktime), reducing computation time by 1-2 orders of magnitude. The library is publicly available and has been downloaded over 5,700 times.
+				<br><strong>Tech stack:</strong> Python, PyTorch, Captum, aeon, pytest.
+			</p>
+			<ul class="actions">
+				<li><a href="https://pypi.org/project/tsCaptum/" class="button primary small">View on PyPI</a></li>
+				<li><a href="https://github.com/mlgig/tscaptum" class="button small">GitHub Repository</a></li>
+			</ul>
+		</div>
+		<hr class="project-divider">
+	</section>
 
-				<!-- One - About -->
-					<section id="one">
-						<header class="major">
-							<h2>PhD Candidate in XAI for Time Series at UCD<br />
-								thesis submitted; viva scheduled</h2>
-						</header>
-						<p> PhD candidate in Computer Science at University College Dublin (UCD), thesis submitted and viva scheduled. My supervisor is Dr. Georgiana Ifrim; we conducted research on Explainable Artificial Intelligence (XAI) for Multivariate Time Series Classification. <br /><br />
-						To enrich my research and foster international collaboration, I undertook a research visit to the Intelligent System Laboratory at the University of Bristol (England,UK) from April to July 2024, under the supervision of Dr. Zahraa Abdallah.<br /><br />
-						I'm currently looking for a job, exploring challenging opportunities where I can apply my research skills to complex problems (e.g. Applied Scientist, ML Engineer).</p>
-						<ul class="actions">
-							<li><a href="Davide_Serramazza_CV.pdf" class="button">Download CV (PDF)</a></li>
-						</ul>
-					</section>
+	<!-- Featured Project Box (drXAI) -->
+	<section id="featured-drxai">
+		<h2>Featured Project: drXAI framework</h2>
+		<div class="project-item">
+			<div class="project-header">
+				<h3>XAI Library for Time Series Feature Selection</h3>
+			</div>
+			<p class="project-details">
+				<strong>Problem:</strong> State of the art for Multivariate Time Series Classifications doesn't scale well with increasing number of channels and time points.<br>
+				<strong>Solution:</strong> Built <strong>drXAI</strong>, a Python framework that selects features (either channels or timepoints) into Multivariate Time Series leveraging on saliency maps. It reduces 80–90% of the data while preserving accuracy.
+				<br><strong>Tech stack:</strong> Python, PyTorch, Captum, tsCaptum.
+			</p>
+			<ul class="actions">
+				<li><a href="https://github.com/davide-serramazza/drXAI" class="button small">GitHub Repository</a></li>
+			</ul>
+		</div>
+		<hr class="project-divider">
+	</section>
 
+	<!-- Publications Section -->
+	<section id="publications">
+		<h2>Publications</h2>
 
+		<div class="publication-item">
+			<div class="publication-header">
+				<h3>Scaling Time Series Classification via XAI-Driven Data Reduction</h3>
+				<span class="publication-date">2026</span>
+			</div>
+			<p class="publication-venue">AALTD at PKDD‑ECML 2026 </p>
+			<p class="publication-authors">Serramazza, D. I.& Le Nguyen, T., & Ifrim, G.</p>
+			<p class="publication-summary">Developed drXAI a framework selecting features into a Multivariate Time Series (either channels or time points) by 1) trainig Hydra, a fast yet effective model 2) apply attribution methods to get feature relevance 3) train SOTA classifiers on reduced data.</p>
+		</div>
 
-					
-					
-				
-				
-				
-				
-				
-				<!-- Featured Project Box -->
-				<section id="featured-project">
-				    <h2> Featured Project: tsCaptum</h2>
-				    <div class="project-item">
-					<div class="project-header">
-					    <h3>XAI Library for Time Series Classification</h3>
-					    <span class="priject-data">Live on PyPI</span>
+		<hr class="publication-divider">
+
+		<div class="publication-item">
+			<div class="publication-header">
+				<h3>An empirical evaluation of factors affecting SHAP explanation of time series classification</h3>
+				<span class="publication-date">2025</span>
+			</div>
+			<p class="publication-venue">TempXAI at PKDD‑ECML 2025 / Springer</p>
+			<p class="publication-authors">Serramazza, D. I. & Papadeas, N. & Abdallah, Z., & Ifrim, G.</p>
+			<p class="publication-summary">Investigated how different segmentation strategies and background datasets impact the quality and reliability of SHAP explanations for time series. Found that equal-length segmentation performs best, length-weighted normalization consistently improves quality, and average background yields a small performance boost for SHAP explanations.</p>
+			<a href="https://link.springer.com/chapter/10.1007/978-3-032-19105-2_32" class="button small">View Paper</a>
+		</div>
+
+		<hr class="publication-divider">
+
+		<div class="publication-item">
+			<div class="publication-header">
+				<h3>A short tutorial for multivariate time series explanation using tsCaptum</h3>
+				<span class="publication-date">2024</span>
+			</div>
+			<p class="publication-venue">Software Impacts, Elsevier</p>
+			<p class="publication-authors">Serramazza, D. I. & Le Nguyen, T., & Ifrim, G.</p>
+			<p class="publication-summary">tsCaptum is a library bridging time series frameworks and Captum to efficiently generate saliency maps for univariate/multivariate classifiers using chunking to reduce computational cost.</p>
+			<a href="https://www.sciencedirect.com/science/article/pii/S2665963824001118" class="button small">View Paper</a>
+		</div>
+
+		<hr class="publication-divider">
+
+		<div class="publication-item">
+			<div class="publication-header">
+				<h3>Improving the evaluation and actionability of explanation methods for multivariate time series classification</h3>
+				<span class="publication-date">2024</span>
+			</div>
+			<p class="publication-venue">PKDD‑ECML 2024 Research Track / Springer</p>
+			<p class="publication-authors">Serramazza, D. I.& Le Nguyen, T., & Ifrim, G.</p>
+			<p class="publication-summary">Improved InterpretTime evaluation methodology to work with non-deep learning classifiers, avoid custom training, and be more robust. Experiments confirm SHAP as the best explainer.</p>
+			<a href="https://link.springer.com/chapter/10.1007/978-3-031-70359-1_11" class="button small">View Paper</a>
+		</div>
+
+		<hr class="publication-divider">
+
+		<div class="publication-item">
+			<div class="publication-header">
+				<h3>Evaluating explanation methods for multivariate time series classification</h3>
+				<span class="publication-date">2023</span>
+			</div>
+			<p class="publication-venue">AALTD at PKDD‑ECML 2023 / Springer</p>
+			<p class="publication-authors">Serramazza, D. I. & Nguyen, T. T. & Le Nguyen, T., & Ifrim, G.</p>
+			<p class="publication-summary">Evaluating explanation methods for multivariate time series classifiers like ROCKET and dResNet using SHAP and dCAM. Results show SHAP outperforms dCAM; techniques for evaluating explainers need refinement.</p>
+			<a href="https://link.springer.com/chapter/10.1007/978-3-031-49896-1_11" class="button small">View Paper</a>
+		</div>
+
+	</section>
+
+	<!-- Education Section -->
+	<section id="education">
+		<h2>Education</h2>
+
+		<!-- PhD -->
+		<div class="education-item">
+			<div class="education-header">
+				<h3>PhD in XAI for Time Series</h3>
+				<span class="education-date">September 2022 – October 2026</span>
+			</div>
+			<p class="education-institution">University College Dublin, Ireland</p>
+			<p class="education-details">
+				Research focus: Explainable Artificial Intelligence (XAI) for Multivariate Time Series Classification<br>
+				Supervisor: Dr. Georgiana Ifrim<br>
+				Funding: Science Foundation Ireland (SFI) via ML-Labs research centre
+			</p>
+		</div>
+
+		<hr class="education-divider">
+
+		<!-- Master's -->
+		<div class="education-item">
+			<div class="education-header">
+				<h3>Master of Science in Computer Science</h3>
+				<span class="education-date">September 2017 – March 2020</span>
+			</div>
+			<p class="education-institution">University of Pisa, Italy</p>
+			<p class="education-details">
+				Specialization: Master degree in AI (Machine Learning & Deep Learning)<br>
+				Final grade: <strong>110/110</strong><br>
+				Thesis: Image captioning with structure generation
+			</p>
+		</div>
+
+		<hr class="education-divider">
+
+		<!-- Bachelor's -->
+		<div class="education-item">
+			<div class="education-header">
+				<h3>Bachelor of Science in Computer Science</h3>
+				<span class="education-date">September 2013 – September 2017</span>
+			</div>
+			<p class="education-institution">University of Pisa, Italy</p>
+			<p class="education-details">
+				Final grade: <strong>100/110</strong>
+			</p>
+		</div>
+	</section>
+
+	<!-- Work Experience Section -->
+	<section id="experience">
+		<h2>Work Experience</h2>
+
+		<div class="job-item">
+			<div class="job-header">
+				<h3>ML Engineer — Production ML Pipeline</h3>
+				<span class="job-date">May 2020 – May 2022</span>
+			</div>
+			<p class="job-title">Mediateca Toscana (with University of Pisa), Italy</p>
+			<p class="job-details">
+				• Built and deployed a production-ready ML pipeline containerized with Docker.<br>
+				• Applied <strong>Computer Vision</strong> (OCR, text extraction, and deep learning models) to process 200+ hours of documentary clips, enabling AI-powered search and a web platform for querying and remixing clips.
+				• Developed REST API microservices and database architecture to allow a remix web platform to query extracted clips.<br>
+				• Owned the full production lifecycle: gathered requirements from non-technical stakeholders, selected models, deployed, and iterated based on feedback.<br>
+			</p>
+		</div>
+	</section>
+
+	<!-- Teaching Section -->
+	<section id="teaching">
+		<h2>Teaching Experience</h2>
+
+		<div class="job-item">
+			<div class="job-header">
+				<h3>Teaching Assistant</h3>
+				<span class="job-date">September 2022 – August 2026</span>
+			</div>
+			<p class="job-title">University College Dublin</p>
+			<p class="job-details">
+				• Data Analytics (COMP47350): 2022/23, 2023/24, 2024/25<br>
+				• Introduction to Artificial Intelligence (COMP30030): 2022/23, 2023/24<br>
+				• Introduction to Programming I (COMP10010): 2023/24, 2024/25<br>
+				• Computer Programming II (COMP10120): 2022/23
+			</p>
+		</div>
+	</section>
+
+	<!-- Skills Section -->
+	<section id="Skills">
+		<h2>Skills</h2>
+		<ul class="skill-list">
+			<li><strong>Core:</strong> Python, PyTorch, TensorFlow, CUDA, Git, Docker, AI-assisted development, CI/CD (GitHub Actions), MLflow</li>
+			<li><strong>AI & ML:</strong> Deep Learning, NLP, Computer Vision and Time Series models; Transformers, scikit-learn, Hugging Face, sktime, aeon, LLM Evaluation, RAG</li>
+			<li><strong>MLOps & Engineering:</strong> REST API developer, Docker, Slurm, FastAPI, Google Cloud (Cloud Run, Firestore), Gemini API, Linux, Github, pytest</li>
+			<li><strong>XAI & Trustworthy AI:</strong> SHAP, KernelSHAP, LIME, Integrated Gradients, GradientSHAP, CAM, Captum</li>
+			<li><strong>Data Handling & Visualization:</strong> Pandas, NumPy, SQL, MongoDB, Spark (familiar), Matplotlib, Seaborn</li>
+			<li><strong>Other languages:</strong> Node.js, JavaScript, TypeScrpit, MATLAB, Java, C++, C, Bash</li>
+		</ul>
+	</section>
+
+	<!-- Job Market Section -->
+	<section id="Job market">
+		<h2>Job Market</h2>
+		<ul class="job-market-list">
+			<li><strong>Role Types:</strong> Applied Scientist, ML Engineer, Data Scientist.</li>
+			<li><strong>Problem Areas:</strong> LLMs, RAG, Agentic AI, Computer Vision, Time Series, XAI, Model Interpretability.</li>
+			<li><strong>Location:</strong> Based in Dublin, Ireland (Open to relocation).</li>
+		</ul>
+	</section>
+
+	<!-- Contact Section -->
+	<section id="contact">
+		<h2>Get In Touch</h2>
+		<p>Feel free to reach out for research collaborations, speaking opportunities, or industry positions.</p>
+		<div class="row">
+			<div class="col-8 col-12-small">
+				<form method="post" action="https://formspree.io/f/your-form-id">
+					<div class="row gtr-uniform gtr-50">
+						<div class="col-6 col-12-xsmall"><input type="text" name="name" id="name" placeholder="Name" /></div>
+						<div class="col-6 col-12-xsmall"><input type="email" name="email" id="email" placeholder="Email" /></div>
+						<div class="col-12"><textarea name="message" id="message" placeholder="Message" rows="4"></textarea></div>
 					</div>
-					<p class="project-details">
-					    <strong>Problem:</strong> Standard XAI tools (like Captum) are not optimized for time-series data and are computationally slow.
-					    <br><strong>Solution:</strong> Built <strong>tsCaptum</strong>, a Python library that bridges Captum with time-series frameworks (aeon, sktime), reducing computation time by 1-2 orders of magnitude.
-					    <br><strong>Tech stack:</strong> Python, PyTorch, Captum, aeon, pytest.
-					</p>
 					<ul class="actions">
-					    <li><a href="https://pypi.org/project/tsCaptum/" class="button primary small">View on PyPI</a></li>
-					    <li><a href="https://github.com/davide-serramazza/tscaptum" class="button small">GitHub Repository</a></li>
+						<li><input type="submit" value="Send Message" /></li>
 					</ul>
-				    </div>
-				    <hr class="education-divider">
-				</section>
+				</form>
+			</div>
+			<div class="col-4 col-12-small">
+				<ul class="labeled-icons">
+					<li>
+						<h3 class="icon solid fa-home"><span class="label">Address</span></h3>
+						Roebuck House<br />
+						Dublin 14, Ireland
+					</li>
+					<li>
+						<h3 class="icon solid fa-envelope"><span class="label">Email</span></h3>
+						<a href="mailto:davide.serramazza@gmail.com">davide.serramazza@gmail.com</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+</div> <!-- End of Main -->
 
-					<h2> Featured Project: drXAI framework</h2>
-					<div class="project-item">
-						<div class="project-header">
-							<h3>XAI Library for Time Series Classification</h3>
-						</div>
-						<p class="project-details">
-							<strong>Problem:</strong> State of the art for Multivariate Time Series Classifications doesn't scale well with increasing number of channels and time points.
-							<br><strong>Solution:</strong> Built <strong>drXAI</strong>, a Python framework that selects features (either channels or timepoints) into Multivariate Time Series leveraging on saliency maps. It reduces 80–90% of the data while preserving accuracy.
-							<br><strong>Tech stack:</strong> Python, PyTorch, Captum, tsCaptum.
-						</p>
-						<ul class="actions">
-							<li><a href="https://github.com/davide-serramazza/drXAI" class="button small">GitHub Repository</a></li>
-						</ul>
-					</div>
-					<hr class="education-divider">
-					</section>
-								
-							
-							
-							
-							
-							
-							
-							
-							
-				<!-- Publications Section -->
-				<section id="publications">
-				    <h2>Publications</h2>
+<!-- Footer -->
+<footer id="footer">
+	<div class="inner">
+		<ul class="icons">
+			<li><a href="https://github.com/davide-serramazza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+			<li><a href="https://linkedin.com/in/davide-italo-serramazza-88b9501a2" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+			<li><a href="https://scholar.google.com/citations?user=DFHxPqMAAAAJ&hl=en" class="icon brands fa-google"><span class="label">Google Scholar</span></a></li>
+		</ul>
+		<ul class="copyright">
+			<li>&copy; Davide Serramazza</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+		</ul>
+	</div>
+</footer>
 
-					<div class="publication-item">
-						<div class="publication-header">
-							<h3>Scaling Time Series Classification via XAI-Driven Data Reduction</h3>
-							<span class="publication-date">2026</span>
-						</div>
-						<p class="publication-venue">AALTD at PKDD‑ECML 2026 </p>
-						<p class="publication-authors">Serramazza, D. I.& Le Nguyen, T., & Ifrim, G.</p>
-						<p class="publication-summary">Developed drXAI a framework selecting features into a Multivariate Time Series (either channels or time points) by 1) trainig Hydra, a fast yet effective model 2) apply attribution methods to get feature relevance 3) train SOTA classifiers on reduced data.</p>
-					</div>
-
-					<hr class="publication-divider">
-
-					<div class="publication-item">
-						<div class="publication-header">
-							<h3>An empirical evaluation of factors affecting SHAP explanation of time series classification</h3>
-							<span class="publication-date">2025</span>
-						</div>
-						<p class="publication-venue">TempXAI at PKDD‑ECML 2025 / Springer</p>
-						<p class="publication-authors">Serramazza, D. I. & Papadeas, N. & Abdallah, Z., & Ifrim, G.</p>
-						<p class="publication-summary">Found that equal-length segmentation performs best, length-weighted normalization consistently improves quality, and average background yields a small performance boost for SHAP explanations.</p>
-						<a href="https://link.springer.com/chapter/10.1007/978-3-032-19105-2_32" class="button small">View Paper</a>
-					</div>
-
-					<hr class="publication-divider">
-
-					<div class="publication-item">
-						<div class="publication-header">
-							<h3>A short tutorial for multivariate time series explanation using tsCaptum</h3>
-							<span class="publication-date">2024</span>
-						</div>
-						<p class="publication-venue">Software Impacts, Elsevier</p>
-						<p class="publication-authors">Serramazza, D. I. & Le Nguyen, T., & Ifrim, G.</p>
-						<p class="publication-summary">tsCaptum is a library bridging time series frameworks and Captum to efficiently generate saliency maps for univariate/multivariate classifiers using chunking to reduce computational cost.</p>
-						<a href="https://www.sciencedirect.com/science/article/pii/S2665963824001118" class="button small">View Paper</a>
-					</div>
-
-					<hr class="publication-divider">
-
-					<div class="publication-item">
-						<div class="publication-header">
-							<h3>Improving the evaluation and actionability of explanation methods for multivariate time series classification</h3>
-							<span class="publication-date">2024</span>
-						</div>
-						<p class="publication-venue">PKDD‑ECML 2024 Research Track / Springer</p>
-						<p class="publication-authors">Serramazza, D. I.& Le Nguyen, T., & Ifrim, G.</p>
-						<p class="publication-summary">Improved InterpretTime evaluation methodology to work with non-deep learning classifiers, avoid custom training, and be more robust. Experiments confirm SHAP as the best explainer.</p>
-						<a href="https://link.springer.com/chapter/10.1007/978-3-031-70359-1_11" class="button small">View Paper</a>
-					</div>
-
-				    
-				    <div class="publication-item">
-						<div class="publication-header">
-						    <h3>Evaluating explanation methods for multivariate time series classification</h3>
-						    <span class="publication-date">2023</span>
-						</div>
-						<p class="publication-venue">AALTD at PKDD‑ECML 2023 / Springer</p>
-						<p class="publication-authors">Serramazza, D. I. & Nguyen, T. T. & Le Nguyen, T., & Ifrim, G.</p>
-						<p class="publication-summary">Evaluating explanation methods for multivariate time series classifiers like ROCKET and dResNet using SHAP and dCAM. Results show SHAP outperforms dCAM; techniques for evaluating explainers need refinement.</p>
-						<a href="https://link.springer.com/chapter/10.1007/978-3-031-49896-1_11" class="button small">View Paper</a>
-				    </div>
-
-				</section>			
-							
-							
-							
-							
-							
-							
-				
-				
-				
-				
-				<!-- Education Section -->
-				<section id="education">
-				    <h2>Education</h2>
-				    
-				    <!-- PhD -->
-				    <div class="education-item">
-						<div class="education-header">
-						    <h3>PhD in XAI for Time Series</h3>
-						    <span class="education-date">September 2022 – August 2026</span>
-						</div>
-						<p class="education-institution">University College Dublin, Ireland</p>
-						<p class="education-details">
-						    Research focus: Explainable Artificial Intelligence (XAI) for Multivariate Time Series Classification<br>
-						    Supervisor: Dr. Georgiana Ifrim<br>
-						    Funding: Science Foundation Ireland (SFI) via ML-Labs research centre
-						</p>
-				    </div>
-				    
-				    <hr class="education-divider">
-				    
-				    <!-- Master's -->
-				    <div class="education-item">
-						<div class="education-header">
-						    <h3>Master of Science in Computer Science</h3>
-						    <span class="education-date">September 2017 – March 2020</span>
-						</div>
-						<p class="education-institution">University of Pisa, Italy</p>
-						<p class="education-details">
-						    Specialization: Master degree in AI (Machine Learning & Deep Learning)<br>
-						    Final grade: <strong>110/110</strong><br>
-						    Thesis: Image captioning with structure generation
-						</p>
-				    </div>
-				    
-				    <hr class="education-divider">
-				    
-				    <!-- Bachelor's -->
-				    <div class="education-item">
-						<div class="education-header">
-						    <h3>Bachelor of Science in Computer Science</h3>
-						    <span class="education-date">September 2013 – September 2017</span>
-						</div>
-						<p class="education-institution">University of Pisa, Italy</p>
-						<p class="education-details">
-						    Final grade: <strong>100/110</strong>
-						</p>
-				    </div>
-				</section>
-
-
-
-
-
-
-
-				<!-- Work Experience Section -->
-				<section id="experience">
-				    <h2>Work Experience</h2>
-				    
-				    <div class="job-item">
-						<div class="job-header">
-						    <h3>Research Fellow (Assegno di ricerca)</h3>
-						    <span class="job-date">May 2020 – May 2022</span>
-						</div>
-						<p class="job-title">University of Pisa, Italy</p>
-						<p class="job-details">Applied ML techniques to extract clips from documentary films for a web remix platform. Developed video processing pipelines using OpenCV and FFmpeg.</p>
-				    </div>
-				</section>
-
-
-
-
-
-
-				<!-- Teaching Section (add this - it's important for academic CVs!) -->
-				<section id="teaching">
-				    <h2>Teaching Experience</h2>
-				    
-				    <div class="job-item">
-						<div class="job-header">
-						    <h3>Teaching Assistant</h3>
-						    <span class="job-date">September 2022 – August 2026</span>
-						</div>
-						<p class="job-title">University College Dublin</p>
-						<p class="job-details">
-						    • Data Analytics (COMP47350): 2022/23, 2023/24, 2024/25<br>
-						    • Introduction to Artificial Intelligence (COMP30030): 2022/23, 2023/24<br>
-						    • Introduction to Programming I (COMP10010): 2023/24, 2024/25<br>
-						    • Computer Programming II (COMP10120): 2022/23
-						</p>
-				    </div>
-				</section>
-
-
-
-
-
-
-				<!-- Skills Section -->
-				<section id="Skills">
-				    <h2>Skills</h2>
-				    <ul class="skill-list">
-				        <li><strong>Programming languages:</strong> Python, Node.js, MATLAB, Java, JavaScript, C++, C, Bash</li>
-				        <li><strong>Deep Learning frameworks:</strong> PyTorch, TensorFlow with CUDA acceleration</li>
-				        <li><strong>Time Series:</strong> sktime, aeon; SOTA classifiers (ROCKET, MiniRocket, Hydra, WEASEL, InceptionTime, ConvTran)</li>
-				        <li><strong>XAI:</strong> SHAP, KernelSHAP, LIME, Feature Ablation, dCAM; frameworks (Captum, SHAP)</li>
-				        <li><strong>Other tools:</strong> Git, Docker, MongoDB, OpenCV, FFmpeg, Express.js</li>
-				    </ul>
-				</section>
-
-				<!-- Skills Section -->
-				<section id="Job market">
-					<h2>Job Market</h2>
-					<ul class="job-market-list">
-						<li><strong>Role Types:</strong> PApplied Scientist, ML Engineer.</li>
-						<li><strong>Problem Areas:</strong> Time Series problems, XAI, Model Interpretability.</li>
-						<li><strong>Time Location:</strong> Willing to relocate</li>
-
-					</ul>
-				</section>
-
-
-
-
-
-				<!-- Contact Section -->
-				<section id="contact">
-					<h2>Get In Touch</h2>
-					<p>Feel free to reach out for research collaborations, speaking opportunities, or industry positions.</p>
-					<div class="row">
-						<div class="col-8 col-12-small">
-							<form method="post" action="https://formspree.io/f/your-form-id">
-								<div class="row gtr-uniform gtr-50">
-									<div class="col-6 col-12-xsmall"><input type="text" name="name" id="name" placeholder="Name" /></div>
-									<div class="col-6 col-12-xsmall"><input type="email" name="email" id="email" placeholder="Email" /></div>
-									<div class="col-12"><textarea name="message" id="message" placeholder="Message" rows="4"></textarea></div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
-						</div>
-						<div class="col-4 col-12-small">
-							<ul class="labeled-icons">
-								<li>
-									<h3 class="icon solid fa-home"><span class="label">Address</span></h3>
-									Roebuck House<br />
-									Dublin 14, Ireland
-								</li>
-								<li>
-									<h3 class="icon solid fa-envelope"><span class="label">Email</span></h3>
-									<a href="mailto:davide.serramazza@gmail.com">davide.serramazza@gmail.com</a>
-								</li>
-							</ul>
-						</div>
-					</div>
-				</section>
-			</div> <!-- End of Main -->
-
-		<!-- Footer -->
-			<footer id="footer">
-				<div class="inner">
-					<ul class="icons">
-						<li><a href="https://github.com/davide-serramazza" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						<li><a href="https://linkedin.com/in/davide-italo-serramazza-88b9501a2" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://scholar.google.com/citations?user=DFHxPqMAAAAJ&hl=en" class="icon brands fa-google"><span class="label">Google Scholar</span></a></li>
-					</ul>
-					<ul class="copyright">
-						<li>&copy; Davide Serramazza</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-					</ul>
-				</div>
-			</footer>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.poptrox.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-	</body>
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.poptrox.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
 </html>
